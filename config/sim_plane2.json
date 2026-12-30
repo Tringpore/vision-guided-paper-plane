@@ -1,0 +1,21 @@
+{
+  "_about": "Plane 2 fitted to the 16 Nov 2026 venue throw-ins (fly_182024, fly_182709, fly_183214) for tools/sim_flight.py --plane (model: tools/plane_model.py). Measured with tools/sim_validate.py: the pink/green wing blobs followed frame by frame in the half-size videos (position, roll = tilt of the pink->green line, span = extent along it), range = focal 1770 x 0.30 m / span (only while |roll| < 25), camera level line at row 750 (the far floor line is at ~760), floor 0.15 m below the lens (planes lying on the floor at row ~776, ~50 px wide). The manual flights (manual01-06) could not be used: the plane is not in the picture while the sticks move.",
+  "_roll": "Bank from the logged steering with the bank's measured value at guidance start; grid fit over the three flights from guidance start to the floor (90 bank readings): roll_per_steer 400 deg/s per unit steering after 0.2 s, lag 0.05 s, no spiral term; rms 11 deg, per flight 6 / 18 / 5 deg, when each throw's own roll rate at handover (+80, -80, +80 deg/s, decaying in 0.3 s) is included. fly_182709 rolled ~2x faster (to -97 deg in 0.4 s at +0.25) than the fit; 182024 ~1x, 183214 ~1x. Range of values that fit about as well: 350-450 deg/s, 0.15-0.25 s, lag 0.03-0.1, spiral 0-0.5/s.",
+  "_flight": "Speed, climb and turn: Nelder-Mead on the image paths (x, y) and the span ranges, with the measured bank imposed, from 0.2 s before guidance to the floor; free per flight: speed, heading, climb, range scale at the start. rms 11-20 px in x, 15-16 px in y; floor reached in the same frame as the video. Six restarts agreed within ~15%. speed_lag_s, climb_lag_s fixed (0.5 s, 0.3 s).",
+  "roll_per_steer": 400.0,
+  "roll_delay_s": 0.2,
+  "roll_lag_s": 0.05,
+  "spiral_per_s": 0.0,
+  "throw_roll_decay_s": 0.3,
+  "speed_full": 4.35,
+  "speed_lag_s": 0.5,
+  "climb_full": -0.79,
+  "climb_per_throttle": 2.0,
+  "bank_sink": 3.5,
+  "climb_lag_s": 0.3,
+  "turn_gain": 0.97,
+  "yaw_per_steer": 0.0,
+  "horizon_y": 750.0,
+  "floor_z": -0.15,
+  "motor_on": 0.12
+}

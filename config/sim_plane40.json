@@ -1,0 +1,19 @@
+{
+  "_about": "40 cm, 180 gsm pink-cyan plane fitted to the 19 Nov 2026 guided throw-ins fly_172753, fly_172906, fly_173158, fly_173344, fly_174607 (tools/plane_model.py; for tools/sim_flight.py --plane). Fitted like config/sim_plane2.json (tools/sim_validate.py functions with span 0.40 m, floor row 752, level line 735): speed / climb / bank sink / turn with the measured bank imposed (Nelder-Mead over the five flights, first round kept: later rounds traded climb against the per-flight starting climb and fitted worse), then roll per steering + delay with the bank from the model. Errors over the guided parts: image x 11-78 px, y 53-150 px rms; bank 13-31 deg rms (plane2's model was ~300 px off in y on these flights). Unlike plane 2 it climbs at full throttle (+0.58 m/s) and rolls ~2.8x more gently per unit steering. Rough: 5 flights, a few seconds each - use it to compare settings, not for exact numbers.",
+  "roll_per_steer": 142.1877,
+  "roll_delay_s": 0.0679,
+  "roll_lag_s": 0.05,
+  "spiral_per_s": 0.0,
+  "throw_roll_decay_s": 0.3,
+  "speed_full": 3.743,
+  "speed_lag_s": 0.5,
+  "climb_full": 0.583,
+  "climb_per_throttle": 0.891,
+  "bank_sink": 7.075,
+  "climb_lag_s": 0.3,
+  "turn_gain": 1.138,
+  "yaw_per_steer": 0.0,
+  "horizon_y": 735.0,
+  "floor_z": -0.15,
+  "motor_on": 0.12
+}

@@ -1,0 +1,45 @@
+{
+  "width": 1152,
+  "height": 648,
+  "framerate": 30,
+  "shutter_us": 4000,
+  "gain": 4.37,
+  "awb_gains": [
+    1.841,
+    2.046
+  ],
+  "lens_position": 0.067,
+  "bitrate": 7000000,
+  "brightness": 143.0,
+  "scale_from_camera": 0.5,
+  "made_by": "pi/fly.py --save-video",
+  "log": "/home/pi/recordings/fly_164340.csv",
+  "frames_in_video": 411,
+  "frames_tracked": 411,
+  "flight": {
+    "config": "detector_pinkblue_evening.json",
+    "light": "daylight",
+    "light_check": {
+      "config": "detector_pinkblue_evening.json",
+      "light": "daylight",
+      "brightness": 149.0,
+      "gain": 4.37,
+      "blue_gain": 2.046,
+      "config_light": null,
+      "match": null,
+      "lock_brightness": 143.0,
+      "warning": null
+    },
+    "control": "control_plane40.json",
+    "launch": "throw_in",
+    "target_px": [
+      1152.0,
+      625.0
+    ],
+    "target_from": "--target-px",
+    "horizon_y": 700.0,
+    "max_steering": 0.2,
+    "span_m": 0.4,
+    "armed": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "width": 2304,
+  "height": 1296,
+  "framerate": 30,
+  "shutter_us": 6000,
+  "gain": 13.52,
+  "awb_gains": [
+    1.214,
+    3.67
+  ],
+  "lens_position": 0.067,
+  "bitrate": 20000000,
+  "brightness": 134.0
+}

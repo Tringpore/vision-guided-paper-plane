@@ -1,0 +1,8 @@
+{
+  "_about": "180 gsm plane with a 40 cm wingspan (19 Nov 2026). fly.py --control config/control_plane40.json. Same as control_plane2.json (30 cm) except the wingspan, which sets the range from the plane's width in the picture (range = focal_px * span_m / width_px). Everything not listed here comes from control.json.",
+  "_extends": "control.json",
+  "plane": {
+    "span_m": 0.40
+  },
+  "sequence": {"release_delay_s": 1.1}
+}

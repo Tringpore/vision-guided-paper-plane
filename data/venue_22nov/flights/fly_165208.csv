@@ -1,0 +1,196 @@
+frame,t_s,phase,note,throttle,steering,v_throttle,v_steering,status,cue,x,y,ye_m,ze_m,range_m,target_x,target_y,track_ms,cam_ms,width,roll
+0,0.0,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,16.4,0.0,,
+1,0.033,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,19.4,33.3,,
+2,0.067,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,38.3,66.6,,
+3,0.1,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,30.9,100.0,,
+4,0.167,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,19.5,166.6,,
+5,0.2,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,17.5,199.9,,
+6,0.233,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,19.3,233.3,,
+7,0.267,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,26.6,266.6,,
+8,0.3,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,27.9,299.9,,
+9,0.333,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,28.0,333.2,,
+10,0.367,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,24.8,366.5,,
+11,0.4,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,32.6,399.9,,
+12,0.433,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,46.3,433.2,,
+13,0.467,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,52.2,466.5,,
+14,0.533,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,45.6,533.2,,
+15,0.6,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,34.2,599.8,,
+16,0.633,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,18.5,633.1,,
+17,0.666,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,18.4,666.4,,
+18,0.7,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,28.8,699.8,,
+19,0.733,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,44.9,733.1,,
+20,0.766,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,34.5,766.4,,
+21,0.8,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,34.1,799.7,,
+22,0.866,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,56.5,866.4,,
+23,0.933,arm,zero throttle to arm the receiver,0.0,0.0,3.3,1.65,searching,,,,,,,,,101.8,933.0,,
+24,1.033,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,57.2,1033.0,,
+25,1.1,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,41.3,1099.6,,
+26,1.133,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,56.2,1132.9,,
+27,1.2,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,79.3,1199.6,,
+28,1.3,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,49.0,1299.5,,
+29,1.333,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,137.1,1332.9,,
+30,1.499,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,76.5,1499.5,,
+31,1.566,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,113.0,1566.1,,
+32,1.699,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,43.9,1699.4,,
+33,1.733,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,35.0,1732.7,,
+34,1.766,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,90.2,1766.0,,
+35,1.866,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,50.8,1866.0,,
+36,1.933,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,39.3,1932.7,,
+37,1.966,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,66.4,1966.0,,
+38,2.033,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,74.5,2032.6,,
+39,2.133,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,37.5,2132.6,,
+40,2.166,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,22.2,2165.9,,
+41,2.199,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,56.9,2199.2,,
+42,2.233,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,55.2,2232.6,,
+43,2.299,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,47.6,2299.2,,
+44,2.366,wait,throw it in,0.8,0.0,0.66,1.65,searching,,,,,,,1152.0,616.0,38.0,2365.8,,
+45,2.399,wait,throw it in,0.8,0.0,0.66,1.65,tracking,colour,959.8,707.0,,,,1152.0,616.0,65.8,2399.2,334.2,-28.9
+46,2.466,wait,throw it in,0.8,0.0,0.66,1.65,tracking,colour,945.3,671.6,,,,1152.0,616.0,48.2,2465.8,271.2,-29.5
+47,2.532,settle,after the throw: straight,0.35,0.0,2.145,1.65,tracking,colour,903.4,657.2,,,,1152.0,616.0,32.0,2532.5,203.7,-11.2
+48,2.566,settle,after the throw: straight,0.35,0.0,2.145,1.65,tracking,colour,882.8,636.2,,,,1152.0,616.0,24.3,2565.8,195.9,-12.7
+49,2.599,settle,after the throw: straight,0.35,0.0,2.145,1.65,tracking,colour,861.7,616.5,,,,1152.0,616.0,18.8,2599.1,181.3,-6.8
+50,2.632,settle,after the throw: straight,0.35,0.0,2.145,1.65,tracking,colour,842.4,607.3,,,,1152.0,616.0,17.2,2632.4,149.4,13.8
+51,2.666,settle,after the throw: straight,0.35,0.0,2.145,1.65,tracking,colour,829.6,597.1,,,,1152.0,616.0,16.2,2665.8,134.7,30.1
+52,2.699,settle,after the throw: straight,0.35,0.0,2.145,1.65,tracking,colour,808.4,585.6,,,,1152.0,616.0,28.3,2699.1,134.7,50.6
+53,2.732,settle,after the throw: straight,0.35,0.0,2.145,1.65,tracking,colour,794.2,576.0,,,,1152.0,616.0,34.3,2732.4,134.7,64.9
+54,2.766,settle,after the throw: straight,0.35,0.0,2.145,1.65,tracking,colour,785.2,564.6,,,,1152.0,616.0,28.9,2765.7,134.7,72.5
+55,2.799,settle,after the throw: straight,0.35,0.0,2.145,1.65,tracking,colour,781.9,553.7,,,,1152.0,616.0,17.9,2799.0,134.7,75.7
+56,2.832,settle,after the throw: straight,0.35,0.0,2.145,1.65,tracking,colour,775.6,541.6,,,,1152.0,616.0,23.8,2832.3,134.7,82.3
+57,2.866,settle,after the throw: straight,0.35,0.0,2.145,1.65,tracking,colour,770.6,530.0,,,,1152.0,616.0,23.0,2865.7,134.7,83.7
+58,2.899,guide,colour bank +90: -0.10->+0.20,0.25,0.2,2.475,1.32,tracking,colour,782.1,449.1,-0.507,0.493,2.629,1152.0,616.0,63.2,2899.0,134.7,90.0
+59,2.966,guide,colour bank +90: -0.12->+0.20,0.25,0.2,2.475,1.32,tracking,colour,777.0,427.9,-0.557,0.31,2.629,1152.0,616.0,45.2,2965.6,134.7,90.0
+60,2.999,guide,colour bank +32: -0.14->-0.04,0.25,-0.038,2.475,1.712,tracking,colour,776.4,418.8,-0.608,0.352,2.895,1152.0,616.0,17.7,2999.0,121.7,31.5
+61,3.032,guide,colour,0.25,-0.148,2.475,1.893,tracking,colour,775.9,409.8,-0.664,0.4,3.162,1152.0,616.0,17.3,3032.3,120.0,16.5
+62,3.066,guide,colour,0.25,-0.157,2.475,1.91,tracking,colour,776.4,401.6,-0.718,0.447,3.429,1152.0,616.0,16.7,3065.6,118.0,8.8
+63,3.099,guide,colour,0.25,-0.166,2.475,1.923,tracking,colour,777.2,394.2,-0.77,0.495,3.695,1152.0,616.0,23.7,3098.9,116.2,4.8
+64,3.132,guide,colour,0.25,-0.172,2.475,1.934,tracking,colour,779.2,388.2,-0.819,0.54,3.962,1152.0,616.0,26.9,3132.3,113.0,3.1
+65,3.166,guide,colour,0.25,-0.178,2.475,1.944,tracking,colour,780.4,383.1,-0.87,0.584,4.228,1152.0,616.0,20.4,3165.6,110.9,3.1
+66,3.199,guide,colour,0.25,-0.183,2.475,1.951,tracking,colour,783.2,379.5,-0.915,0.624,4.495,1152.0,616.0,17.1,3198.9,107.4,3.4
+67,3.232,guide,colour,0.25,-0.186,2.475,1.958,tracking,colour,785.3,376.8,-0.963,0.662,4.761,1152.0,616.0,15.7,3232.2,103.9,4.0
+68,3.266,guide,colour,0.25,-0.19,2.475,1.963,tracking,colour,787.8,375.3,-1.008,0.697,5.028,1152.0,616.0,13.0,3265.5,96.6,4.7
+69,3.299,guide,colour,0.25,-0.194,2.475,1.97,tracking,colour,789.0,374.3,-1.06,0.731,5.295,1152.0,616.0,14.2,3298.9,83.7,5.0
+70,3.332,guide,colour,0.25,-0.197,2.475,1.974,tracking,colour,791.8,374.4,-1.103,0.761,5.561,1152.0,616.0,25.0,3332.2,71.8,5.5
+71,3.366,guide,colour,0.25,-0.2,2.475,1.98,tracking,colour,791.8,376.5,-1.162,0.781,5.828,1152.0,616.0,15.9,3365.5,55.9,11.0
+72,3.399,guide,colour,0.25,-0.2,2.475,1.98,tracking,colour,794.9,379.1,-1.199,0.799,6.094,1152.0,616.0,13.5,3398.8,40.5,16.6
+73,3.432,guide,colour,0.25,-0.199,2.475,1.979,tracking,colour,801.3,383.7,-1.212,0.805,6.361,1152.0,616.0,11.1,3432.1,25.7,15.5
+74,3.465,guide,none,0.25,-0.195,2.475,1.971,coasting,none,805.7,386.7,-1.228,0.815,6.528,1152.0,616.0,12.6,3465.5,25.7,16.8
+75,3.499,guide,motion,0.25,-0.183,2.475,1.951,tracking,motion,815.1,392.6,-1.208,0.804,6.694,1152.0,616.0,13.9,3498.8,25.7,17.7
+76,3.532,guide,motion,0.25,-0.172,2.475,1.934,tracking,motion,822.7,399.0,-1.207,0.794,6.861,1152.0,616.0,23.0,3532.1,25.7,18.4
+77,3.565,guide,none,0.25,-0.164,2.475,1.92,coasting,none,829.7,404.1,-1.209,0.793,7.027,1152.0,616.0,20.5,3565.4,25.7,18.9
+78,3.599,guide,none,0.25,-0.156,2.475,1.907,coasting,none,836.7,409.2,-1.21,0.792,7.194,1152.0,616.0,19.1,3598.7,25.7,19.2
+79,3.632,guide,none,0.25,-0.148,2.475,1.895,coasting,none,843.8,414.3,-1.21,0.789,7.36,1152.0,616.0,14.4,3632.1,25.7,19.4
+80,3.665,guide,motion,0.25,-0.145,2.475,1.889,tracking,motion,848.0,428.9,-1.225,0.725,7.527,1152.0,616.0,15.0,3665.4,25.7,19.6
+81,3.699,guide,motion,0.25,-0.138,2.475,1.878,tracking,motion,855.9,439.9,-1.215,0.684,7.694,1152.0,616.0,14.4,3698.7,25.7,19.7
+82,3.732,guide,motion,0.25,-0.122,2.475,1.851,tracking,motion,868.4,451.7,-1.167,0.636,7.86,1152.0,616.0,26.2,3732.1,25.7,19.7
+83,3.765,guide,motion,0.283,-0.115,2.367,1.839,tracking,motion,875.0,463.3,-1.171,0.59,8.027,1152.0,616.0,24.6,3765.4,25.7,19.8
+84,3.799,guide,motion,0.315,-0.111,2.26,1.834,tracking,motion,880.6,474.9,-1.18,0.544,8.194,1152.0,616.0,22.1,3798.7,25.7,19.8
+85,3.832,guide,motion,0.35,-0.104,2.145,1.821,tracking,motion,889.0,487.7,-1.16,0.489,8.36,1152.0,616.0,16.5,3832.0,25.7,
+86,3.865,guide,motion,0.391,-0.095,2.011,1.806,tracking,motion,897.6,502.3,-1.138,0.417,8.527,1152.0,616.0,16.0,3865.3,25.7,
+87,3.899,guide,colour bank -28: -0.11->-0.15,0.44,-0.15,1.848,1.898,tracking,colour,902.1,519.6,-1.337,0.373,10.093,1152.0,616.0,11.8,3898.7,29.0,-27.7
+88,3.932,guide,colour,0.466,-0.09,1.762,1.799,tracking,colour,913.7,529.0,-1.277,0.36,10.36,1152.0,616.0,15.4,3932.0,37.9,-1.9
+89,3.965,guide,colour,0.482,-0.08,1.71,1.782,tracking,colour,921.4,537.5,-1.273,0.341,10.626,1152.0,616.0,17.7,3965.3,42.6,12.6
+90,3.999,guide,colour,0.509,-0.068,1.621,1.762,tracking,colour,930.1,548.6,-1.25,0.276,10.893,1152.0,616.0,19.2,3998.6,42.6,22.8
+91,4.032,guide,colour bank +29: -0.05->+0.01,0.551,0.014,1.481,1.628,tracking,colour,941.1,562.6,-1.197,0.175,11.159,1152.0,616.0,13.9,4031.9,42.6,29.2
+92,4.065,guide,colour bank +33: -0.02->+0.09,0.603,0.091,1.31,1.5,tracking,colour,953.9,577.9,-1.124,0.06,11.426,1152.0,616.0,13.2,4065.3,42.6,32.7
+93,4.099,guide,colour bank +51: +0.02->+0.20,0.617,0.2,1.263,1.32,tracking,colour,971.1,586.5,-0.953,0.037,11.159,1152.0,616.0,12.9,4098.6,42.6,50.7
+94,4.132,guide,motion bank +60: +0.03->+0.20,0.646,0.2,1.167,1.32,tracking,motion,979.4,598.8,-0.95,-0.048,11.326,1152.0,616.0,24.1,4131.9,42.6,59.5
+95,4.165,guide,colour bank +42: +0.06->+0.20,0.693,0.2,1.013,1.32,tracking,colour,993.2,616.1,-0.8,-0.18,10.693,1152.0,616.0,18.0,4165.2,49.3,41.8
+96,4.199,guide,colour,0.762,0.072,0.784,1.532,tracking,colour,1005.5,636.9,-0.745,-0.352,10.959,1152.0,616.0,18.1,4198.5,58.4,16.3
+97,4.232,guide,colour,0.799,0.092,0.663,1.499,tracking,colour,1019.0,650.1,-0.671,-0.421,11.226,1152.0,616.0,17.0,4231.9,58.4,8.2
+98,4.265,guide,none,0.841,0.11,0.524,1.468,coasting,none,1031.9,665.5,-0.599,-0.527,11.392,1152.0,616.0,19.2,4265.2,58.4,1.7
+99,4.299,guide,none,0.883,0.129,0.387,1.438,coasting,none,1044.8,680.9,-0.524,-0.635,11.559,1152.0,616.0,18.2,4298.5,58.4,-2.9
+100,4.332,guide,none,0.923,0.146,0.253,1.408,coasting,none,1057.6,696.3,-0.446,-0.746,11.726,1152.0,616.0,31.5,4331.8,58.4,-6.1
+101,4.365,guide,none,0.963,0.164,0.12,1.379,coasting,none,1070.5,711.7,-0.366,-0.86,11.892,1152.0,616.0,35.5,4365.1,58.4,-8.4
+102,4.398,guide,motion,0.95,0.185,0.166,1.344,tracking,motion,1085.3,710.9,-0.264,-0.816,12.059,1152.0,616.0,33.2,4398.5,58.4,-9.9
+103,4.432,guide,motion,1.0,0.2,0.0,1.32,tracking,motion,1104.1,731.8,-0.113,-1.012,12.226,1152.0,616.0,21.6,4431.8,58.4,-11.0
+104,4.465,guide,motion,1.0,0.2,0.0,1.32,tracking,motion,1118.2,741.4,-0.021,-1.064,12.392,1152.0,616.0,18.3,4465.1,58.4,-11.8
+105,4.498,guide,none,1.0,0.2,0.0,1.32,coasting,none,1132.8,754.1,0.082,-1.168,12.559,1152.0,616.0,14.8,4498.4,58.4,-12.3
+106,4.532,guide,none,1.0,0.2,0.0,1.32,coasting,none,1147.5,766.9,0.189,-1.274,12.725,1152.0,616.0,19.7,4531.8,58.4,-12.7
+107,4.565,guide,none,1.0,0.2,0.0,1.32,coasting,none,1162.1,779.6,0.298,-1.383,12.892,1152.0,616.0,21.2,4565.1,58.4,-13.0
+108,4.598,guide,none,1.0,0.2,0.0,1.32,coasting,none,1176.8,792.3,0.41,-1.493,13.059,1152.0,616.0,16.0,4598.4,58.4,-13.2
+109,4.632,guide,none,1.0,0.2,0.0,1.32,coasting,none,1191.4,805.0,0.524,-1.606,13.225,1152.0,616.0,14.6,4631.7,58.4,
+110,4.665,guide,none,1.0,0.2,0.0,1.32,coasting,none,1206.1,817.7,0.642,-1.722,13.392,1152.0,616.0,13.7,4665.1,58.4,
+111,4.698,guide,none,1.0,0.2,0.0,1.32,coasting,none,1220.7,830.4,0.761,-1.839,13.558,1152.0,616.0,17.8,4698.4,58.4,
+112,4.732,guide,none,1.0,0.2,0.0,1.32,coasting,none,1235.4,843.1,0.884,-1.959,13.725,1152.0,616.0,29.6,4731.7,58.4,
+113,4.765,guide,none,1.0,0.2,0.0,1.32,coasting,none,1250.0,855.8,1.009,-2.081,13.892,1152.0,616.0,22.0,4765.0,58.4,
+114,4.798,guide,none,1.0,0.2,0.0,1.32,coasting,none,1264.7,868.5,1.137,-2.205,14.058,1152.0,616.0,18.2,4798.3,58.4,
+115,4.832,guide,none held at the cap: +0.20->0,1.0,0.0,0.0,1.65,coasting,none,1279.3,881.2,1.267,-2.331,14.225,1152.0,616.0,15.8,4831.6,58.4,
+116,4.865,guide,none held at the cap: +0.20->0,1.0,0.0,0.0,1.65,coasting,none,1294.0,893.9,1.4,-2.459,14.391,1152.0,616.0,15.3,4865.0,58.4,
+117,4.898,guide,none held at the cap: +0.20->0,1.0,0.0,0.0,1.65,coasting,none,1308.6,906.6,1.536,-2.59,14.558,1152.0,616.0,15.1,4898.3,58.4,
+118,4.932,guide,none held at the cap: +0.20->0,1.0,0.0,0.0,1.65,coasting,none,1323.3,919.3,1.674,-2.722,14.725,1152.0,616.0,30.4,4931.6,58.4,
+119,4.965,guide,none,1.0,0.2,0.0,1.32,coasting,none,1337.9,932.0,1.814,-2.857,14.891,1152.0,616.0,26.3,4964.9,58.4,
+120,4.998,guide,"plane lost: grace, motors on 0.5 s more, centred",0.35,0.0,2.145,1.65,searching,,,,,,,1152.0,616.0,30.9,4998.3,,
+121,5.032,guide,"plane lost: grace, motors on 0.4 s more, centred",0.35,0.0,2.145,1.65,searching,,,,,,,1152.0,616.0,50.9,5031.6,,
+122,5.065,guide,"plane lost: grace, motors on 0.4 s more, centred",0.35,0.0,2.145,1.65,searching,,,,,,,1152.0,616.0,37.2,5064.9,,
+123,5.132,guide,"plane lost: grace, motors on 0.3 s more, centred",0.35,0.0,2.145,1.65,searching,,,,,,,1152.0,616.0,23.7,5131.5,,
+124,5.165,guide,"plane lost: grace, motors on 0.3 s more, centred",0.35,0.0,2.145,1.65,searching,,,,,,,1152.0,616.0,25.7,5164.9,,
+125,5.198,guide,"plane lost: grace, motors on 0.3 s more, centred",0.35,0.0,2.145,1.65,searching,,,,,,,1152.0,616.0,24.9,5198.2,,
+126,5.232,guide,"plane lost: grace, motors on 0.2 s more, centred",0.35,0.0,2.145,1.65,searching,,,,,,,1152.0,616.0,43.6,5231.5,,
+127,5.265,guide,"plane lost: grace, motors on 0.2 s more, centred",0.35,0.0,2.145,1.65,searching,,,,,,,1152.0,616.0,42.3,5264.8,,
+128,5.298,guide,"plane lost: grace, motors on 0.2 s more, centred",0.35,0.0,2.145,1.65,searching,,,,,,,1152.0,616.0,24.5,5298.2,,
+129,5.331,guide,"plane lost: grace, motors on 0.1 s more, centred",0.35,0.0,2.145,1.65,searching,,,,,,,1152.0,616.0,26.7,5331.5,,
+130,5.365,guide,"plane lost: grace, motors on 0.1 s more, centred",0.35,0.0,2.145,1.65,searching,,,,,,,1152.0,616.0,26.6,5364.8,,
+131,5.398,guide,"plane lost: grace, motors on 0.1 s more, centred",0.35,0.0,2.145,1.65,searching,,,,,,,1152.0,616.0,33.1,5398.1,,
+132,5.431,guide,"plane lost: grace, motors on 0.0 s more, centred",0.35,0.0,2.145,1.65,searching,,,,,,,1152.0,616.0,56.7,5431.4,,
+133,5.498,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,39.9,5498.1,,
+134,5.531,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,26.0,5531.4,,
+135,5.565,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,26.8,5564.7,,
+136,5.598,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,39.6,5598.1,,
+137,5.631,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,40.2,5631.4,,
+138,5.698,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,35.4,5698.0,,
+139,5.731,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,27.2,5731.3,,
+140,5.765,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,24.8,5764.7,,
+141,5.798,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,24.0,5798.0,,
+142,5.831,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,46.5,5831.3,,
+143,5.865,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,42.3,5864.6,,
+144,5.898,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,26.0,5897.9,,
+145,5.965,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,25.8,5964.6,,
+146,5.998,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,23.9,5997.9,,
+147,6.031,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,37.3,6031.2,,
+148,6.065,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,49.0,6064.5,,
+149,6.098,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,36.0,6097.9,,
+150,6.165,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,31.9,6164.5,,
+151,6.198,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,36.0,6197.8,,
+152,6.231,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,75.9,6231.2,,
+153,6.298,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,52.3,6297.8,,
+154,6.364,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,40.7,6364.4,,
+155,6.398,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,59.0,6397.8,,
+156,6.464,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,78.9,6464.4,,
+157,6.564,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,43.8,6564.4,,
+158,6.598,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,82.8,6597.7,,
+159,6.698,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,48.6,6697.7,,
+160,6.731,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,39.0,6731.0,,
+161,6.798,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,31.6,6797.6,,
+162,6.831,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,77.6,6830.9,,
+163,6.898,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,45.4,6897.6,,
+164,6.964,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,36.1,6964.2,,
+165,6.998,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,47.1,6997.6,,
+166,7.031,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,75.2,7030.9,,
+167,7.131,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,34.6,7130.8,,
+168,7.164,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,36.9,7164.2,,
+169,7.197,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,76.1,7197.5,,
+170,7.264,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,62.1,7264.1,,
+171,7.331,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,44.3,7330.8,,
+172,7.397,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,75.3,7397.4,,
+173,7.464,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,76.8,7464.1,,
+174,7.564,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,49.5,7564.0,,
+175,7.597,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,104.6,7597.3,,
+176,7.731,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,49.9,7730.6,,
+177,7.764,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,43.9,7764.0,,
+178,7.831,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,83.5,7830.6,,
+179,7.897,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,59.7,7897.2,,
+180,7.964,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,45.2,7963.9,,
+181,8.031,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,79.5,8030.5,,
+182,8.097,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,62.1,8097.2,,
+183,8.164,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,48.5,8163.8,,
+184,8.23,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,96.5,8230.5,,
+185,8.33,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,64.3,8330.4,,
+186,8.397,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,56.6,8397.1,,
+187,8.464,guide,"plane lost: lost_throttle, centred",0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,115.1,8463.7,,
+188,8.564,done,flight over: motors off,0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,65.2,8563.7,,
+189,8.63,done,flight over: motors off,0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,103.0,8630.3,,
+190,8.73,done,flight over: motors off,0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,51.9,8730.3,,
+191,8.797,done,flight over: motors off,0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,75.3,8796.9,,
+192,8.897,done,flight over: motors off,0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,49.7,8896.9,,
+193,8.93,done,flight over: motors off,0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,54.1,8930.2,,
+194,8.997,done,flight over: motors off,0.0,0.0,3.3,1.65,searching,,,,,,,1152.0,616.0,62.0,8996.9,,

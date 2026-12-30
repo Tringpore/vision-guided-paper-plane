@@ -1,0 +1,97 @@
+{
+  "plane_mode": "wings",
+  "process_scale": 0.5,
+  "plane": {
+    "colour": {
+      "h_lo": 5,
+      "h_hi": 25,
+      "s_lo": 120,
+      "s_hi": 255,
+      "v_lo": 120,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 20000,
+      "max_aspect": 8.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wing_left": {
+    "colour": {
+      "h_lo": 167,
+      "h_hi": 7,
+      "s_lo": 80,
+      "s_hi": 255,
+      "v_lo": 147,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 40000,
+      "max_aspect": 40.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wing_right": {
+    "colour": {
+      "h_lo": 72,
+      "h_hi": 92,
+      "s_lo": 85,
+      "s_hi": 255,
+      "v_lo": 183,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 40000,
+      "max_aspect": 40.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wings": {
+    "max_area_ratio": 4.0,
+    "sep_ratio_lo": 0.3,
+    "sep_ratio_hi": 4.0,
+    "max_roll_deg": 75
+  },
+  "motion": {
+    "enabled": true,
+    "history": 150,
+    "var_threshold": 25,
+    "learn_rate": -1,
+    "blob": {
+      "min_area": 4,
+      "max_area": 20000,
+      "max_aspect": 8.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 1,
+    "scale": 0.25
+  },
+  "target": {
+    "colour": {
+      "h_lo": 95,
+      "h_hi": 130,
+      "s_lo": 80,
+      "s_hi": 255,
+      "v_lo": 80,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 50,
+      "max_area": 500000,
+      "max_aspect": 2.0,
+      "min_fill": 0.5
+    },
+    "open_px": 2,
+    "close_px": 5
+  }
+}

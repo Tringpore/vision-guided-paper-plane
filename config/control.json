@@ -1,0 +1,83 @@
+{
+  "_NEEDS_CHECKING": [
+    "outputs: channels CONFIRMED (0 = throttle, 1 = steering)",
+    "outputs: throttle is REVERSED (bench, 6 Nov 2026): 3.3 V = off, 0 V = full; motors start at 15% (2.81 V), stop at 10% (2.97 V); where full speed starts is not measured; steering centre 1.65 V, +/-1.65 V assumed",
+    "outputs.steering_sign: -1 since 7 Nov 2026 (field check: +1 sped up the LEFT motor; 6 Nov bench had +1)",
+    "outputs.steering_gain: how the transmitter mixes the right stick into the two motors",
+    "camera.focal_px: calibrate the wide lens (checkerboard)",
+    "plane.span_m, guidance.trim_throttle / min_throttle: for the plane actually flown",
+    "guidance.latency_s: full loop delay including transmitter and motors",
+    "plane.release_range_m / max_speed_mps: launcher distance from the camera and the plane's top speed (range cap)",
+    "see docs/CONTROL.md",
+    "plane.cruise_speed_mps: the plane's cruise speed (range rate for the error rates, see tools/sim_flight.py)",
+    "runway launch: plane.runway_range_m, sequence.liftoff_widths / roll_min_s / roll_max_s (film a takeoff)",
+    "camera.horizon_y 695: the floor line, from the 7 Nov venue and the 13 Nov throws (plane on the floor at y 697-702); recheck when the camera moves (tools/pi_view.py). Used for the runway lift-off and the throw-in landed check"
+  ],
+  "camera": {
+    "focal_px": 1770.0,
+    "width": 2304,
+    "height": 1296,
+    "horizon_y": 695.0
+  },
+  "plane": {
+    "span_m": 0.22,
+    "min_range_m": 0.3,
+    "max_range_m": 15.0,
+    "release_range_m": 1.0,
+    "runway_range_m": 1.0,
+    "max_speed_mps": 8.0,
+    "cruise_speed_mps": 5.0,
+    "roll_range_max_deg": 0.0,
+    "max_range_rate_mps": 0.0
+  },
+  "guidance": {
+    "kp_y": 0.4,
+    "kd_y": 2.0,
+    "kp_z": 3.0,
+    "kd_z": 1.5,
+    "trim_throttle": 0.8,
+    "min_throttle": 0.73,
+    "latency_s": 0.07,
+    "max_steering": 0.7,
+    "bank_limit_deg": 0.0,
+    "bank_level_per_deg": 0.02,
+    "hold_frames": 0,
+    "rest_frames": 6,
+    "lost_throttle": 0.0,
+    "lost_grace_s": 0.0,
+    "lost_grace_throttle": 1.0,
+    "rate_smooth_s": 0.15
+  },
+  "sequence": {
+    "connect_pulse_s": 1.0,
+    "connect_wait_s": 3.0,
+    "arm_s": 1.0,
+    "launch": "throw",
+    "throw_in_throttle": 0.8,
+    "throw_in_frames": 3,
+    "throw_in_max_s": 6.0,
+    "throw_in_settle_s": 0.5,
+    "landed_widths": 0.3,
+    "landed_frames": 2,
+    "spinup_s": 2.5,
+    "launch_throttle": 1.0,
+    "flight_s": 4.5,
+    "max_run_s": 8.0,
+    "liftoff_widths": 0.5,
+    "roll_min_s": 0.3,
+    "roll_max_s": 1.5,
+    "roll_steering": 0.0
+  },
+  "outputs": {
+    "throttle_channel": 0,
+    "steering_channel": 1,
+    "throttle_v_zero": 3.3,
+    "throttle_v_full": 0.0,
+    "steering_v_centre": 1.65,
+    "steering_v_span": 1.65,
+    "steering_sign": -1,
+    "steering_gain": 1.0,
+    "left_motor_scale": 1.0,
+    "right_motor_scale": 1.0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "_about": "Plane 2 (pink / yellow-green wings, 7 Nov 2026). fly.py --control config/control_plane2.json, with --config config/detector_plane2.json. Everything not listed here comes from control.json.",
+  "_extends": "control.json",
+  "plane": {
+    "span_m": 0.30
+  }
+}

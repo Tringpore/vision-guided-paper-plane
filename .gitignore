@@ -1,0 +1,59 @@
+# ---- Recorded data (share via Google Drive / OneDrive, not git) ----
+data/
+recordings/
+*.mp4
+*.h264
+*.mjpeg
+*.avi
+*.mkv
+*.mov
+*.yuv
+*.dng
+*_pts.txt
+# ...except the presentation's own clips and labelled videos (docs/presentation/)
+!docs/presentation/video/*.mp4
+!docs/presentation/clips/*.mp4
+!docs/presentation/clips/*_pts.txt
+
+# ---- Analysis outputs ----
+output/
+results/
+plots/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+
+# ---- Secrets / local config ----
+.env
+*.key
+*.pem
+
+# ---- ML model weights (large; share separately) ----
+*.pt
+*.pth
+*.onnx
+*.hef
+
+# ---- Hailo compiler logs and caches (written to the folder it runs in) ----
+acceleras.log
+allocator.log
+hailo_sdk.*.log
+hailo_sdk.client.log
+bias_correction_cache_*/
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

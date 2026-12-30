@@ -1,0 +1,112 @@
+{
+  "_about": "Pink (left) / cyan (right) plane under the hall lamps (18 Nov 2026, camera on the floor, gain 5.0, white balance red 1.73 / blue 2.21). Same as detector_pinkblue.json except the cyan wing needs saturation >= 70 (was 40): with this bluer white balance ~40% of the pale floor falls in the cyan hue at saturation up to ~55, merged with the cyan wing and the plane was never found (data/venue_18nov/crowd0102: 0/199 frames; with 70: 199/199, true width ~190 px). Cyan wing saturation median ~180. No false planes in crowd0101/crowd0102 (crowd incl. teal vests, maroon shirts). Don't use it in daylight: it loses the far daylight spot pbspot15 (16/31 -> 0/31). tracker.track_colours (--relax-tracking): cyan s >= 70, v >= 80; pink s >= 25, v >= 80. Far plane under the lamps not yet tested.",
+  "plane_mode": "wings",
+  "process_scale": 0.5,
+  "plane": {
+    "colour": {
+      "h_lo": 5,
+      "h_hi": 25,
+      "s_lo": 120,
+      "s_hi": 255,
+      "v_lo": 120,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 20000,
+      "max_aspect": 8.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wing_left": {
+    "colour": {
+      "h_lo": 140,
+      "h_hi": 178,
+      "s_lo": 40,
+      "s_hi": 255,
+      "v_lo": 120,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 40000,
+      "max_aspect": 40.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wing_right": {
+    "colour": {
+      "h_lo": 80,
+      "h_hi": 100,
+      "s_lo": 70,
+      "s_hi": 255,
+      "v_lo": 160,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 40000,
+      "max_aspect": 40.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wings": {
+    "max_area_ratio": 15.0,
+    "sep_ratio_lo": 0.3,
+    "sep_ratio_hi": 2.5,
+    "max_roll_deg": 75
+  },
+  "motion": {
+    "enabled": true,
+    "history": 150,
+    "var_threshold": 25,
+    "learn_rate": -1,
+    "ignore_shadows": false,
+    "scale": 0.25,
+    "blob": {
+      "min_area": 4,
+      "max_area": 20000,
+      "max_aspect": 8.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 1
+  },
+  "target": {
+    "colour": {
+      "h_lo": 95,
+      "h_hi": 130,
+      "s_lo": 80,
+      "s_hi": 255,
+      "v_lo": 80,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 50,
+      "max_area": 500000,
+      "max_aspect": 2.0,
+      "min_fill": 0.5
+    },
+    "open_px": 2,
+    "close_px": 5
+  },
+  "tracker": {
+    "acquire_max_jump_px": 120,
+    "track_colours": {
+      "wing_right": {
+        "s_lo": 70,
+        "v_lo": 80
+      },
+      "wing_left": {
+        "s_lo": 25,
+        "v_lo": 80
+      }
+    }
+  }
+}

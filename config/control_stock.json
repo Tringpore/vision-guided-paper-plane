@@ -1,0 +1,11 @@
+{
+  "_about": "The stock plane. fly.py / bench.py --control config/control_stock.json. Everything not listed here comes from control.json.",
+  "_extends": "control.json",
+  "_NEEDS_CHECKING": [
+    "plane.span_m: MEASURE tip to tip. 0.25 m is a guess from the recorded clips. The error in metres the controller reacts to scales with it.",
+    "guidance gains and trim_throttle / min_throttle: the simulator's design E values (no model of the stock plane yet)"
+  ],
+  "plane": {
+    "span_m": 0.25
+  }
+}

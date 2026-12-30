@@ -1,0 +1,11 @@
+{
+  "_about": "Our custom plane (design E in the simulator). fly.py / bench.py --control config/control_custom.json. Everything not listed here comes from control.json.",
+  "_extends": "control.json",
+  "_NEEDS_CHECKING": [
+    "plane.span_m: design E's 0.60 m; measure the plane as built",
+    "guidance gains, trim_throttle / min_throttle: from the simulator (results/measured/reference_E_F.json)"
+  ],
+  "plane": {
+    "span_m": 0.60
+  }
+}

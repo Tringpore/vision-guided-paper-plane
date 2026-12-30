@@ -1,0 +1,112 @@
+{
+  "_about": "Pink (left) / cyan (right) plane, bright daylight, camera on the floor (17 Nov 2026, gain 5-10). Tuned on data/venue_17nov pbspot01-15 + pbempty01: found at every spot except the very far ones (pbspot04, pbspot14: plane 20-40 px) and one held overhead nearly edge-on (pbspot09); no false planes (CAMPUS CENTRE lettering, red and teal shirts rejected). Not yet tried in flight. The plane checker has not seen this plane: fly without --verify until it is retrained. acquire_max_jump_px 120 (17 Nov, fly_132421: a close fast pass moved 50-65 px a frame and was never locked onto with the default 30). tracker.track_colours (used only with --relax-tracking, inside the window around the plane): cyan saturation >= 100, brightness >= 80; pink saturation >= 25, brightness >= 80 (17 Nov, fly_123541).",
+  "plane_mode": "wings",
+  "process_scale": 0.5,
+  "plane": {
+    "colour": {
+      "h_lo": 5,
+      "h_hi": 25,
+      "s_lo": 120,
+      "s_hi": 255,
+      "v_lo": 120,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 20000,
+      "max_aspect": 8.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wing_left": {
+    "colour": {
+      "h_lo": 140,
+      "h_hi": 178,
+      "s_lo": 40,
+      "s_hi": 255,
+      "v_lo": 120,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 40000,
+      "max_aspect": 40.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wing_right": {
+    "colour": {
+      "h_lo": 80,
+      "h_hi": 100,
+      "s_lo": 40,
+      "s_hi": 255,
+      "v_lo": 160,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 40000,
+      "max_aspect": 40.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wings": {
+    "max_area_ratio": 15.0,
+    "sep_ratio_lo": 0.3,
+    "sep_ratio_hi": 2.5,
+    "max_roll_deg": 75
+  },
+  "motion": {
+    "enabled": true,
+    "history": 150,
+    "var_threshold": 25,
+    "learn_rate": -1,
+    "ignore_shadows": false,
+    "scale": 0.25,
+    "blob": {
+      "min_area": 4,
+      "max_area": 20000,
+      "max_aspect": 8.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 1
+  },
+  "target": {
+    "colour": {
+      "h_lo": 95,
+      "h_hi": 130,
+      "s_lo": 80,
+      "s_hi": 255,
+      "v_lo": 80,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 50,
+      "max_area": 500000,
+      "max_aspect": 2.0,
+      "min_fill": 0.5
+    },
+    "open_px": 2,
+    "close_px": 5
+  },
+  "tracker": {
+    "acquire_max_jump_px": 120,
+    "track_colours": {
+      "wing_right": {
+        "s_lo": 100,
+        "v_lo": 80
+      },
+      "wing_left": {
+        "s_lo": 25,
+        "v_lo": 80
+      }
+    }
+  }
+}

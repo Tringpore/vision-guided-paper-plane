@@ -1,0 +1,112 @@
+{
+  "_about": "Pink (left) / cyan (right) plane, hall lamps in the EVENING (18 Nov 2026). Use after a fresh record.py check in lamp light. Same as detector_pinkblue_lamps.json except lower brightness limits: pink v >= 100 (lamps 120), cyan v >= 75 (lamps 160); cyan saturation stays >= 70 so the pale bluish floor is still rejected. Tuned 18 Nov on full-size frames: late-evening flights 172250-174201 plane found 65/81 (lamps 32/81), 0 false pairs on 70 empty pre-throw frames; crowd0101 (people, bags at the CAMPUS CENTRE pillar) 0 false tracker locks with --static-mask 1. Pink v 80-90 locked onto the red bag/'CENTRE' letters + tinted glass at (213,669), so pink stays at 100. Also fine on the 17 Nov daylight data (subagent A: no checker-accepted false pairs; tracks pbmanual02 against shaded balconies). Not found: fly_173127 (picture brightness 101 on a stale camera lock - re-lock instead). Always fly with --verify (plane checker v5) and --static-mask 1. tracker.track_colours (--relax-tracking): cyan s >= 70, v >= 60; pink s >= 25, v >= 60.",
+  "plane_mode": "wings",
+  "process_scale": 0.5,
+  "plane": {
+    "colour": {
+      "h_lo": 5,
+      "h_hi": 25,
+      "s_lo": 120,
+      "s_hi": 255,
+      "v_lo": 120,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 20000,
+      "max_aspect": 8.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wing_left": {
+    "colour": {
+      "h_lo": 140,
+      "h_hi": 178,
+      "s_lo": 40,
+      "s_hi": 255,
+      "v_lo": 100,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 40000,
+      "max_aspect": 40.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wing_right": {
+    "colour": {
+      "h_lo": 80,
+      "h_hi": 100,
+      "s_lo": 70,
+      "s_hi": 255,
+      "v_lo": 75,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 40000,
+      "max_aspect": 40.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wings": {
+    "max_area_ratio": 15.0,
+    "sep_ratio_lo": 0.3,
+    "sep_ratio_hi": 2.5,
+    "max_roll_deg": 75
+  },
+  "motion": {
+    "enabled": true,
+    "history": 150,
+    "var_threshold": 25,
+    "learn_rate": -1,
+    "ignore_shadows": false,
+    "scale": 0.25,
+    "blob": {
+      "min_area": 4,
+      "max_area": 20000,
+      "max_aspect": 8.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 1
+  },
+  "target": {
+    "colour": {
+      "h_lo": 95,
+      "h_hi": 130,
+      "s_lo": 80,
+      "s_hi": 255,
+      "v_lo": 80,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 50,
+      "max_area": 500000,
+      "max_aspect": 2.0,
+      "min_fill": 0.5
+    },
+    "open_px": 2,
+    "close_px": 5
+  },
+  "tracker": {
+    "acquire_max_jump_px": 120,
+    "track_colours": {
+      "wing_right": {
+        "s_lo": 70,
+        "v_lo": 60
+      },
+      "wing_left": {
+        "s_lo": 25,
+        "v_lo": 60
+      }
+    }
+  }
+}

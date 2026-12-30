@@ -1,0 +1,99 @@
+{
+  "_about": "Colours for bright daylight from the glass roof with the camera on the floor (16 Nov 2026, gain ~7): green only bright (v >= 160) and hue >= 63, to stay clear of the pale grey-green floor; pairs up to 2.5 wing-lengths apart (far away the green shows mostly as its upturned winglet). Tuned on data/venue_16nov (plane parked at 11 spots, 2-15 m): found at all but the one facing the camera, no false planes. Not yet tried in flight. TUNING_LOG 3.15.",
+  "plane_mode": "wings",
+  "process_scale": 0.5,
+  "plane": {
+    "colour": {
+      "h_lo": 5,
+      "h_hi": 25,
+      "s_lo": 120,
+      "s_hi": 255,
+      "v_lo": 120,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 20000,
+      "max_aspect": 8.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wing_left": {
+    "colour": {
+      "h_lo": 140,
+      "h_hi": 178,
+      "s_lo": 40,
+      "s_hi": 255,
+      "v_lo": 140,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 40000,
+      "max_aspect": 40.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wing_right": {
+    "colour": {
+      "h_lo": 63,
+      "h_hi": 92,
+      "s_lo": 55,
+      "s_hi": 255,
+      "v_lo": 160,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 4,
+      "max_area": 40000,
+      "max_aspect": 40.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 2
+  },
+  "wings": {
+    "max_area_ratio": 15.0,
+    "sep_ratio_lo": 0.3,
+    "sep_ratio_hi": 2.5,
+    "max_roll_deg": 75
+  },
+  "motion": {
+    "enabled": true,
+    "history": 150,
+    "var_threshold": 25,
+    "learn_rate": -1,
+    "ignore_shadows": false,
+    "scale": 0.25,
+    "blob": {
+      "min_area": 4,
+      "max_area": 20000,
+      "max_aspect": 8.0,
+      "min_fill": 0.0
+    },
+    "open_px": 0,
+    "close_px": 1
+  },
+  "target": {
+    "colour": {
+      "h_lo": 95,
+      "h_hi": 130,
+      "s_lo": 80,
+      "s_hi": 255,
+      "v_lo": 80,
+      "v_hi": 255
+    },
+    "blob": {
+      "min_area": 50,
+      "max_area": 500000,
+      "max_aspect": 2.0,
+      "min_fill": 0.5
+    },
+    "open_px": 2,
+    "close_px": 5
+  }
+}
